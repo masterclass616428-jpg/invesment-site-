@@ -1,0 +1,7 @@
+{
+  "name": "Copy of InvestBangla - Micro-Investment Platform",
+  "description": "A professional, mobile-first investment and earning platform with daily tasks, multi-tier referral system, and integrated wallet for Bangladeshi users.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
